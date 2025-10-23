@@ -35,14 +35,13 @@ document.addEventListener("DOMContentLoaded", function () {
     "August",
     "September",
     "October",
-    "November",
-    "December",
+
   ];
 
-  const targetDay = 7;
-  const targetMonthIndex = 11; // December
-  const targetYear = 2024;
-  const birthYear = 2001;
+  const targetDay = 24;
+  const targetMonthIndex = 9; // December
+  const targetYear = 2025;
+  const birthYear = 2003;
 
   let currentDay = 1;
   let currentMonthIndex = 0;
@@ -70,7 +69,7 @@ document.addEventListener("DOMContentLoaded", function () {
       // Stop animation when target is reached
       clearInterval(interval);
     }
-  }, 250); // Smoother speed adjustment
+  }, 200); // Smoother speed adjustment
 });
 
 // animation timeline
